@@ -7,8 +7,8 @@ _Erfaring med systemutvikling siden 2005. Erfaring med med personalledelse og re
 _Master i Informatikk i 2005, Universitetet i Oslo_ <br>
 
 ## Overordnet erfaring
- - **2024-Nå: Twoday**, Lead consultant
-     - **2024-Nå: Vy Digital.** Prosjekter: Team Reise (Reisesøk og informasjon i app og på web). Roller: Tech-lead.
+ - **2024-Nå: Twoday**, Executive consultant
+     - **2024-Nå: Vy Digital.** Prosjekter: Team Basis (Kjøpsgjennomføring og bilettutstedelse), Team Reise (Reisesøk og informasjon i app og på web). Roller: Plass-sjef og Techlead.
  - **2007-2024: Knowit Objectnet**, Seniorkonsulent, Gruppeleder, Ledende fagrekrutterer
      - **2024: Bærum Kommune.** Prosjekter: Klimadashboard. Roller: Mentor for sommerjobbere
      - **2023-2024: Tolletaten.** Prosjekter: Digitoll. Roller: Plass-sjef og Seniorutvikler
@@ -73,11 +73,12 @@ Sigmund fungerte som tech-lead, teamleder, løsningsarkitekt og tidvis prosjektl
 
 ## Kurs og sertifiseringer _tatt_
 {% include badgeawsdeveloperassociate.html %}
+ - 2026: **Privacy Awareness 2026**, Twoday/Nanolearning
  - 2025: **Privacy Awareness 2025**, Twoday/Nanolearning
- - 2024: **Privacy/GDPR 2024**, Twoday/Nanolearning
- - 2024: **Information Security Awareness 2023**, Twoday/Nanolearning
  - 2024: **AWS Certified Developer - Associate**, Amazon Web Services Training and Certification
  - 2024: **Advanced React**, Coursera/Meta
+ - 2024: **Privacy/GDPR 2024**, Twoday/Nanolearning
+ - 2024: **Information Security Awareness 2023**, Twoday/Nanolearning
  - 2023: **Hvordan lede Unge**, Yong
  - 2023: **Anticorruption**, Knowit
  - 2022: **Sertifisering i Likestilling og Mangfold**, Knowit
